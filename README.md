@@ -49,7 +49,10 @@ logicmojo-ai-ml-june-2026/
 │   │   └── notebooks/
 │   ├── 14_pytorch_fundamentals/
 │   │   └── notebooks/
-│   └── 15_convolutional_neural_networks/
+│   ├── 15_convolutional_neural_networks/
+│   │   ├── notes/
+│   │   └── notebooks/
+│   └── 16_natural_language_processing/
 │       ├── notes/
 │       └── notebooks/
 ├── assignments/
@@ -90,6 +93,8 @@ logicmojo-ai-ml-june-2026/
 | 25 | CNN Training and Generalization | 14th Nov | `lecture_materials/15_convolutional_neural_networks/` |
 | 26 | Modern CNN Architectures - Theory | 15th Nov | `lecture_materials/15_convolutional_neural_networks/` |
 | 27 | Transfer Learning and Grad-CAM | 21st Nov | `lecture_materials/15_convolutional_neural_networks/` |
+| 28 | NLP Basics | 28th Nov | `lecture_materials/16_natural_language_processing/` |
+| 29 | Character-Level Language Modelling | 29th Nov | `lecture_materials/16_natural_language_processing/` |
 
 ## Notebooks
 
