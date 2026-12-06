@@ -95,6 +95,8 @@ logicmojo-ai-ml-june-2026/
 | 27 | Transfer Learning and Grad-CAM | 21st Nov | `lecture_materials/15_convolutional_neural_networks/` |
 | 28 | NLP Basics | 28th Nov | `lecture_materials/16_natural_language_processing/` |
 | 29 | Character-Level Language Modelling | 29th Nov | `lecture_materials/16_natural_language_processing/` |
+| 30 | Word Embeddings | 05th Dec | `lecture_materials/16_natural_language_processing/` |
+| 31 | Sequence Models and Vanilla RNNs | 06th Dec | `lecture_materials/16_natural_language_processing/` |
 
 ## Notebooks
 

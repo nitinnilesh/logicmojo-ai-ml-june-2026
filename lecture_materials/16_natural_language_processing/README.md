@@ -1,6 +1,6 @@
 # Natural Language Processing
 
-Live teaching materials from the NLP classes taught on 28 and 29 November 2026.
+Live teaching materials from the NLP classes taught on 28-29 November and 5-6 December 2026.
 
 ## Lecture Materials
 
@@ -20,6 +20,20 @@ Live teaching materials from the NLP classes taught on 28 and 29 November 2026.
 - Reimplements the bigram model as a neural network using one-hot inputs, logits, cross-entropy, and gradient descent.
 - Extends the model using character embeddings and a context-window MLP, then explores temperature-controlled generation, test loss, uniqueness, and novelty.
 
+### Lecture 30 - Word Embeddings - 5 December 2026
+
+- `notebooks/30_word_embeddings_live.ipynb`
+- Builds distributional word representations from a small, interpretable corpus.
+- Covers context windows, Skip-Gram training pairs, co-occurrence matrices, cosine similarity, and trainable embedding lookup tables.
+- Implements a full-softmax Skip-Gram model in PyTorch, inspects gradients and nearest neighbors, and visualizes learned embeddings using PCA.
+
+### Lecture 31 - Sequence Models and Vanilla RNNs - 6 December 2026
+
+- `notebooks/31_sequence_models_rnn_live.ipynb`
+- Builds one vanilla-RNN state update directly from its input, recurrent weights, bias, and `tanh` activation.
+- Reuses the same cell across an ordered sequence and demonstrates that reversing the inputs changes the final hidden state.
+- Reproduces the scratch recurrence with `torch.nn.RNN` using copied weights and inspects gradients through intermediate hidden states.
+
 ## Topics Covered
 
 - Text cleaning, tokenization, normalization, and vocabulary construction.
@@ -30,3 +44,7 @@ Live teaching materials from the NLP classes taught on 28 and 29 November 2026.
 - Count-based and neural bigram models.
 - Negative log-likelihood, cross-entropy, embeddings, and context windows.
 - Temperature-controlled sampling and generated-output inspection.
+- Distributional word representations, context windows, and co-occurrence statistics.
+- Skip-Gram with full softmax, trainable embeddings, cosine similarity, and PCA visualization.
+- Sequence order, hidden states, recurrent parameter sharing, and vanilla-RNN forward computation.
+- PyTorch RNN outputs and gradient flow through recurrent state updates.
