@@ -23,6 +23,7 @@ Live teaching materials from the NLP classes taught on 28-29 November and 5-6 De
 ### Lecture 30 - Word Embeddings - 5 December 2026
 
 - `notebooks/30_word_embeddings_live.ipynb`
+- `notes/30_word_embeddings_live_notes.pdf`
 - Builds distributional word representations from a small, interpretable corpus.
 - Covers context windows, Skip-Gram training pairs, co-occurrence matrices, cosine similarity, and trainable embedding lookup tables.
 - Implements a full-softmax Skip-Gram model in PyTorch, inspects gradients and nearest neighbors, and visualizes learned embeddings using PCA.
@@ -30,6 +31,7 @@ Live teaching materials from the NLP classes taught on 28-29 November and 5-6 De
 ### Lecture 31 - Sequence Models and Vanilla RNNs - 6 December 2026
 
 - `notebooks/31_sequence_models_rnn_live.ipynb`
+- `notes/31_sequence_models_rnn_live_notes.pdf`
 - Builds one vanilla-RNN state update directly from its input, recurrent weights, bias, and `tanh` activation.
 - Reuses the same cell across an ordered sequence and demonstrates that reversing the inputs changes the final hidden state.
 - Reproduces the scratch recurrence with `torch.nn.RNN` using copied weights and inspects gradients through intermediate hidden states.
