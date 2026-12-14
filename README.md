@@ -97,6 +97,8 @@ logicmojo-ai-ml-june-2026/
 | 29 | Character-Level Language Modelling | 29th Nov | `lecture_materials/16_natural_language_processing/` |
 | 30 | Word Embeddings | 05th Dec | `lecture_materials/16_natural_language_processing/` |
 | 31 | Sequence Models and Vanilla RNNs | 06th Dec | `lecture_materials/16_natural_language_processing/` |
+| 32 | RNN Story Question Answering | 12th Dec | `lecture_materials/16_natural_language_processing/` |
+| 33 | LSTM and GRU | 13th Dec | `lecture_materials/16_natural_language_processing/` |
 
 ## Notebooks
 

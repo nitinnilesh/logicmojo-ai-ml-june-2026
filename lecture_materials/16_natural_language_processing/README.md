@@ -1,6 +1,6 @@
 # Natural Language Processing
 
-Live teaching materials from the NLP classes taught on 28-29 November and 5-6 December 2026.
+Live teaching materials from the NLP classes taught on 28-29 November, 5-6 December, and 12-13 December 2026.
 
 ## Lecture Materials
 
@@ -36,6 +36,21 @@ Live teaching materials from the NLP classes taught on 28-29 November and 5-6 De
 - Reuses the same cell across an ordered sequence and demonstrates that reversing the inputs changes the final hidden state.
 - Reproduces the scratch recurrence with `torch.nn.RNN` using copied weights and inspects gradients through intermediate hidden states.
 
+### Lecture 32 - RNN Story Question Answering - 12 December 2026
+
+- `notebooks/32_rnn_story_qa_live.ipynb`
+- Builds a controlled story-question answering task in which an RNN must track people, objects, and locations through ordered events.
+- Compares an orderless mean-embedding baseline with a vanilla RNN and tests exact counterfactual stories containing the same words in different orders.
+- Inspects state updates, memory across increasing distractor distances, a failed prediction trace, and one-hop versus two-hop reasoning.
+
+### Lecture 33 - LSTM and GRU - 13 December 2026
+
+- `notebooks/33_lstm_gru_live.ipynb`
+- `notes/33_lstm_gru_live_notes.pdf`
+- Motivates gated recurrence through long-term dependencies and vanishing gradients, then introduces learned gates, LSTM memory, and the GRU alternative.
+- Calculates an LSTM forward step from its input, previous hidden state, previous cell state, weights, and biases.
+- Separates input, forget, candidate, and output computations, then verifies the handwritten LSTM result against PyTorch using copied parameters.
+
 ## Topics Covered
 
 - Text cleaning, tokenization, normalization, and vocabulary construction.
@@ -50,3 +65,7 @@ Live teaching materials from the NLP classes taught on 28-29 November and 5-6 De
 - Skip-Gram with full softmax, trainable embeddings, cosine similarity, and PCA visualization.
 - Sequence order, hidden states, recurrent parameter sharing, and vanilla-RNN forward computation.
 - PyTorch RNN outputs and gradient flow through recurrent state updates.
+- Story question answering, order sensitivity, distractor stress tests, and recurrent-state diagnostics.
+- One-hop and two-hop sequence reasoning with controlled synthetic stories.
+- Learned gates, LSTM cell memory, additive updates, and the GRU architecture.
+- Handwritten LSTM forward computation and agreement with PyTorch recurrent layers.
