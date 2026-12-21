@@ -99,6 +99,8 @@ logicmojo-ai-ml-june-2026/
 | 31 | Sequence Models and Vanilla RNNs | 06th Dec | `lecture_materials/16_natural_language_processing/` |
 | 32 | RNN Story Question Answering | 12th Dec | `lecture_materials/16_natural_language_processing/` |
 | 33 | LSTM and GRU | 13th Dec | `lecture_materials/16_natural_language_processing/` |
+| 34 | Encoder-Decoder Architecture with Attention | 19th Dec | `lecture_materials/16_natural_language_processing/` |
+| 35 | Transformer Architecture - Introduction | 20th Dec | `lecture_materials/16_natural_language_processing/` |
 
 ## Notebooks
 

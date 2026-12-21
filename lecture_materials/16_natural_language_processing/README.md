@@ -1,6 +1,6 @@
 # Natural Language Processing
 
-Live teaching materials from the NLP classes taught on 28-29 November, 5-6 December, and 12-13 December 2026.
+Live teaching materials from the NLP classes taught on 28-29 November, 5-6 December, 12-13 December, and 19-20 December 2026.
 
 ## Lecture Materials
 
@@ -51,6 +51,22 @@ Live teaching materials from the NLP classes taught on 28-29 November, 5-6 Decem
 - Calculates an LSTM forward step from its input, previous hidden state, previous cell state, weights, and biases.
 - Separates input, forget, candidate, and output computations, then verifies the handwritten LSTM result against PyTorch using copied parameters.
 
+### Lecture 34 - Encoder-Decoder Architecture with Attention - 19 December 2026
+
+- `notebooks/34_seq2seq_encoder_decoder_attention_live.ipynb`
+- `notes/34_seq2seq_encoder_decoder_attention_live_notes.pdf`
+- Builds an LSTM encoder-decoder system for translating structured Hinglish workplace requests into English.
+- Compares a fixed-context sequence-to-sequence baseline with additive attention under the same training setup.
+- Covers tokenization, vocabularies, padding, packed sequences, teacher forcing, greedy decoding, attention masking, and attention heatmaps.
+
+### Lecture 35 - Transformer Architecture: Introduction - 20 December 2026
+
+- `notebooks/35_transformer_architecture_intro_live.ipynb`
+- `notes/35_transformer_architecture_intro_live_notes.pdf`
+- Introduces Transformer sequence modelling through the Hinglish-to-English task used during the live class.
+- Builds self-attention from queries, keys, values, scaled dot-product scores, softmax weights, and context vectors.
+- Covers causal masking, positional encoding, the encoder-decoder Transformer, training, greedy decoding, and the importance of positional information.
+
 ## Topics Covered
 
 - Text cleaning, tokenization, normalization, and vocabulary construction.
@@ -69,3 +85,7 @@ Live teaching materials from the NLP classes taught on 28-29 November, 5-6 Decem
 - One-hop and two-hop sequence reasoning with controlled synthetic stories.
 - Learned gates, LSTM cell memory, additive updates, and the GRU architecture.
 - Handwritten LSTM forward computation and agreement with PyTorch recurrent layers.
+- Sequence-to-sequence learning with LSTM encoders and decoders, teacher forcing, and greedy decoding.
+- Additive attention, padding masks, alignment heatmaps, and comparison with a fixed-context bottleneck.
+- Transformer queries, keys, values, scaled dot-product attention, causal masks, and positional encoding.
+- Encoder-decoder Transformers for introductory Hinglish-to-English sequence transduction.
