@@ -1,6 +1,6 @@
 # Natural Language Processing
 
-Live teaching materials from the NLP classes taught on 28-29 November, 5-6 December, 12-13 December, and 19-20 December 2026.
+Live teaching materials from the NLP classes taught on 28-29 November, 5-6 December, 12-13 December, 19-20 December, and 27 December 2026.
 
 ## Lecture Materials
 
@@ -67,6 +67,14 @@ Live teaching materials from the NLP classes taught on 28-29 November, 5-6 Decem
 - Builds self-attention from queries, keys, values, scaled dot-product scores, softmax weights, and context vectors.
 - Covers causal masking, positional encoding, the encoder-decoder Transformer, training, greedy decoding, and the importance of positional information.
 
+### Lecture 36 - Transformer Coding with Samanantar - 27 December 2026
+
+- `notebooks/36_transformer_samanantar_live.ipynb`
+- Builds an end-to-end multilingual Transformer translation pipeline using English-to-Hindi and English-to-Marathi examples from Samanantar.
+- Covers language tags, SentencePiece subword tokenization, padding and causal masks, positional encoding, encoder self-attention, decoder masked self-attention, and cross-attention.
+- Implements the complete model with PyTorch `nn.Transformer`, trains it with shifted decoder targets, and evaluates translations using BLEU and chrF.
+- Inspects generated translations and cross-attention alignments to connect the model's computations with its predictions.
+
 ## Topics Covered
 
 - Text cleaning, tokenization, normalization, and vocabulary construction.
@@ -89,3 +97,5 @@ Live teaching materials from the NLP classes taught on 28-29 November, 5-6 Decem
 - Additive attention, padding masks, alignment heatmaps, and comparison with a fixed-context bottleneck.
 - Transformer queries, keys, values, scaled dot-product attention, causal masks, and positional encoding.
 - Encoder-decoder Transformers for introductory Hinglish-to-English sequence transduction.
+- Multilingual Transformer training with Samanantar, language tags, and SentencePiece subword units.
+- BLEU and chrF evaluation, greedy translation, and cross-attention visualization.
