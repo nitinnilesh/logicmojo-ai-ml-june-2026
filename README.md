@@ -1,6 +1,6 @@
 # LogicMojo AI/ML - June 2026
 
-Lecture notes, live class notebooks, assignments, and supporting material for the LogicMojo AI/ML June 2026 batch.
+Lecture notes, live class notebooks, assignments, capstone projects, and supporting material for the LogicMojo AI/ML June 2026 batch.
 
 Instructor: Nitin Nilesh
 
@@ -56,6 +56,7 @@ logicmojo-ai-ml-june-2026/
 │       ├── notes/
 │       └── notebooks/
 ├── assignments/
+├── capstone_projects/
 ├── hackathons/
 │   └── 01_purchase_intent_prediction/
 ├── datasets/
@@ -118,6 +119,10 @@ Assignments are placed topic-wise inside the `assignments/` folder.
 | 3 | K Nearest Neighbors | `assignments/03_k_nearest_neighbors/` |
 | 4 | Decision Trees and Random Forests | `assignments/04_decision_tree_random_forest/` |
 | 5 | PyTorch Fundamentals | `assignments/05_pytorch_fundamentals/` |
+
+## Capstone Projects
+
+Five two-week team projects are available in [capstone_projects/](capstone_projects/README.md). Each brief covers the problem, data sources, evaluation, deliverables, and review criteria. AI-assisted coding is encouraged, but teams are responsible for understanding, verifying, and explaining their work.
 
 ## Hackathons
 
